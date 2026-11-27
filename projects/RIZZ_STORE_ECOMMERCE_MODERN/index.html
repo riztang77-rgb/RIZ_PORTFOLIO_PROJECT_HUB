@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIZZ STORE — Company System</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+<main id="dashboard">
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-badge">
+                <i class="ri-building-line"></i>
+                CORPORATE INFORMATION SYSTEM
+            </span>
+
+            <h1>
+                RIZZ STORE
+            </h1>
+
+            <p>
+                Perusahaan multi-sektor dengan pengalaman lebih dari
+                <strong>40 tahun</strong> dalam menyediakan berbagai
+                produk dan layanan untuk masyarakat.
+            </p>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>40+</strong>
+                    <span>Tahun Berdiri</span>
+                </div>
+
+                <div>
+                    <strong>850+</strong>
+                    <span>Karyawan</span>
+                </div>
+
+                <div>
+                    <strong>5</strong>
+                    <span>Sektor Bisnis</span>
+                </div>
+
+                <div>
+                    <strong>32</strong>
+                    <span>Kota</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         COMPANY MAP
+    ====================================================== -->
+    <section class="company-map-section">
+
+        <div class="section-heading">
+
+            <span>
+                <i class="ri-node-tree"></i>
+                COMPANY NAVIGATION
+            </span>
+
+            <h2>
+                Explore RIZZ STORE
+            </h2>
+
+            <p>
+                Pilih bagian perusahaan yang ingin kamu lihat.
+            </p>
+
+        </div>
+
+
+        <div class="company-map">
+
+
+            <!-- =================================================
+                 TOP PRODUCT
+            ================================================== -->
+
+            <button
+                class="map-node product-node elektronik"
+                data-page="elektronik" onclick="location.href='elektronik/elektronik.html'"
+            >
+                <i class="ri-computer-line"></i>
+
+                <span>ELEKTRONIK</span>
+
+                <small>
+                    Produk Elektronik
+                </small>
+            </button>
+
+
+            <!-- =================================================
+                 LEFT TOP
+            ================================================== -->
+
+            <button
+                class="map-node company-node visi"
+                data-page="visi" onclick="location.href='visi-misi/visi_misi.html'"
+            >
+                <i class="ri-focus-3-line"></i>
+
+                <span>VISI & MISI</span>
+
+                <small>
+                    Arah Perusahaan
+                </small>
+            </button>
+
+
+            <!-- =================================================
+                 LEFT MIDDLE
+            ================================================== -->
+
+            <button
+                class="map-node company-node tentang"
+                data-page="tentang" onclick="location.href='tentang/tentang.html'"
+            >
+                <i class="ri-building-4-line"></i>
+
+                <span>TENTANG</span>
+
+                <small>
+                    Profil Perusahaan
+                </small>
+            </button>
+
+
+            <!-- =================================================
+                 CENTER HUB
+            ================================================== -->
+
+            <button
+                class="company-hub"
+                id="companyHub"
+                data-page="home"
+            >
+
+                <div class="hub-ring ring-one"></div>
+                <div class="hub-ring ring-two"></div>
+
+                <div class="hub-content">
+
+                    <div class="hub-logo">
+                        R
+                    </div>
+
+                    <strong>
+                        RIZZ
+                    </strong>
+
+                    <span>
+                        STORE
+                    </span>
+
+                </div>
+
+            </button>
+
+
+            <!-- =================================================
+                 RIGHT TOP
+            ================================================== -->
+
+            <button
+                class="map-node employee-node"
+                
+            >
+
+                <i class="ri-team-line"></i>
+
+                <span>KARYAWAN</span>
+
+                <small>
+                    🔒 KHUSUS KARYAWAN
+                </small>
+
+            </button>
+
+
+            <!-- =================================================
+                 RIGHT MIDDLE
+            ================================================== -->
+
+            <button
+                class="map-node company-node struktur"
+                data-page="struktur" onclick="location.href='struktur/struktur.html'"
+            >
+
+                <i class="ri-organization-chart"></i>
+
+                <span>STRUKTUR</span>
+
+                <small>
+                    Organisasi Perusahaan
+                </small>
+
+            </button>
+
+
+            <!-- =================================================
+                 BOTTOM COMPANY
+            ================================================== -->
+
+            <button
+                class="map-node company-node sejarah"
+                data-page="sejarah" onclick="location.href='sejarah/sejarah.html'"
+            >
+
+                <i class="ri-history-line"></i>
+
+                <span>SEJARAH</span>
+
+                <small>
+                    Perjalanan Perusahaan
+                </small>
+
+            </button>
+
+
+            <!-- =================================================
+                 PRODUCT NODES
+            ================================================== -->
+
+            <button
+                class="map-node product-node obat"
+                data-page="obat" onclick="location.href='obat/obat.html'"
+            >
+
+                <i class="ri-medicine-bottle-line"></i>
+
+                <span>OBAT-OBATAN</span>
+
+                <small>
+                    Produk Kesehatan
+                </small>
+
+            </button>
+
+
+            <button
+                class="map-node product-node pertanian"
+                data-page="pertanian" onclick="location.href='pertanian/pertanian.html'"
+            >
+
+                <i class="ri-seedling-line"></i>
+
+                <span>ALAT PERTANIAN</span>
+
+                <small>
+                    Peralatan Pertanian
+                </small>
+
+            </button>
+
+
+            <button
+                class="map-node product-node kendaraan"
+                data-page="kendaraan" onclick="location.href='kendaraan/kendaraan.html'"
+            >
+
+                <i class="ri-car-line"></i>
+
+                <span>KENDARAAN</span>
+
+                <small>
+                    Kendaraan & Transportasi
+                </small>
+
+            </button>
+
+
+            <button
+                class="map-node product-node makanan"
+                data-page="makanan" onclick="location.href='makanan/makanan.html'"
+            >
+
+                <i class="ri-restaurant-line"></i>
+
+                <span>MAKANAN</span>
+
+                <small>
+                    Produk Makanan
+                </small>
+
+            </button>
+
+
+            <!-- =================================================
+                 CONNECTOR
+                 CSS YANG MENGATUR POSISI
+            ================================================== -->
+
+            <div class="map-connector connector-top"></div>
+            <div class="map-connector connector-left"></div>
+            <div class="map-connector connector-right"></div>
+            <div class="map-connector connector-bottom"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         INFORMATION
+    ====================================================== -->
+
+    <section class="bottom-information">
+
+        <div class="info-box">
+
+            <i class="ri-shield-check-line"></i>
+
+            <div>
+                <h3>Company Information</h3>
+
+                <p>
+                    Informasi perusahaan, sejarah, visi misi,
+                    struktur organisasi dan bidang usaha RIZZ STORE.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <i class="ri-shopping-bag-3-line"></i>
+
+            <div>
+                <h3>Multi Sector Business</h3>
+
+                <p>
+                    RIZZ STORE bergerak di berbagai sektor seperti
+                    elektronik, kesehatan, pertanian, kendaraan
+                    dan makanan.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <i class="ri-lock-password-line"></i>
+
+            <div>
+                <h3>Employee Area</h3>
+
+                <p>
+                    Sistem internal perusahaan khusus untuk
+                    karyawan dan administrator.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>

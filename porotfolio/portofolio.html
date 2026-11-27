@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Rizky Bintang Alfahri - Software Engineering, Full-Stack Development, Data Analytics, AI, dan Desain.">
+    <title>Rizky Bintang Alfahri | Portfolio</title>
+    <link rel="stylesheet" href="porotfolio.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="brand">R<span>.</span>B</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        ☰
+    </button>
+
+    <nav id="navMenu">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero section" id="home">
+        <div class="hero-content reveal">
+            <div class="status">
+                <span class="status-dot"></span>
+                Student Developer · Open to Internship
+            </div>
+
+            <p class="eyebrow">HELLO, I'M</p>
+            <h1>Rizky Bintang<br><span>Alfahri.</span></h1>
+
+            <p class="hero-description">
+                Santri SMK yang sedang berkembang di bidang
+                Software Engineering, Full-Stack Development,
+                Data Analytics, AI, dan Digital Design.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="button button-primary">Explore Projects ↗</a>
+                <a href="#about" class="button button-secondary">About Me</a>
+            </div>
+
+            <div class="hero-tags">
+                <span>Software Engineering</span>
+                <span>Full-Stack</span>
+                <span>Data Analytics</span>
+                <span>AI & Design</span>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="hero-card">
+                <div class="hero-card-top">
+                    <span class="window-dot"></span>
+                    <span class="window-dot"></span>
+                    <span class="window-dot"></span>
+                    <span class="card-label">developer.profile</span>
+                </div>
+
+                <div class="code-preview">
+                    <p><span class="code-purple">const</span> developer = {</p>
+                    <p class="indent">name: <span class="code-green">'Rizky Bintang'</span>,</p>
+                    <p class="indent">role: <span class="code-green">'Student Developer'</span>,</p>
+                    <p class="indent">focus: [</p>
+                    <p class="indent-more"><span class="code-green">'Software Engineering'</span>,</p>
+                    <p class="indent-more"><span class="code-green">'Full-Stack Development'</span>,</p>
+                    <p class="indent-more"><span class="code-green">'Data & AI'</span></p>
+                    <p class="indent">]</p>
+                    <p>};</p>
+                </div>
+
+                <div class="hero-card-bottom">
+                    <span class="status-dot"></span>
+                    Always learning, always building
+                </div>
+            </div>
+
+            <div class="floating-badge badge-top">✦ Build with purpose</div>
+            <div class="floating-badge badge-bottom">Code · Analyze · Create</div>
+        </div>
+    </section>
+
+    <section class="stats section reveal">
+        <div class="stat-item">
+            <strong id="projectCount">0</strong>
+            <span>Projects</span>
+        </div>
+        <div class="stat-item">
+            <strong id="skillCount">0</strong>
+            <span>Technologies</span>
+        </div>
+        <div class="stat-item">
+            <strong>04</strong>
+            <span>Focus Areas</span>
+        </div>
+        <div class="stat-item">
+            <strong>01</strong>
+            <span>Goal: Keep Growing</span>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="section-heading reveal">
+            <p class="eyebrow">01 / ABOUT ME</p>
+            <h2>Learning today.<br><span>Building tomorrow.</span></h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>
+                    Saya Rizky Bintang Alfahri, pelajar SMK yang memiliki
+                    ketertarikan pada teknologi, pemrograman, analisis data,
+                    kecerdasan buatan, dan desain digital.
+                </p>
+                <p>
+                    Saya senang mempelajari bagaimana teknologi dapat
+                    menyelesaikan masalah nyata. Saya terus mengembangkan
+                    kemampuan melalui pembelajaran mandiri dan project.
+                </p>
+                <p>
+                    Saat ini saya mencari kesempatan magang untuk belajar
+                    langsung dari lingkungan kerja profesional, berkolaborasi,
+                    dan memberikan kontribusi melalui kemampuan yang saya miliki.
+                </p>
+            </div>
+
+            <div class="about-info reveal">
+                <div class="info-row">
+                    <span>Education</span>
+                    <strong>SMK · Class XI</strong>
+                </div>
+                <div class="info-row">
+                    <span>Location</span>
+                    <strong>Sukoharjo, Indonesia</strong>
+                </div>
+                <div class="info-row">
+                    <span>Current Focus</span>
+                    <strong>Software & Web Development</strong>
+                </div>
+                <div class="info-row">
+                    <span>Goal</span>
+                    <strong>Internship & Professional Growth</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section expertise-section" id="expertise">
+        <div class="section-heading reveal">
+            <p class="eyebrow">02 / EXPERTISE</p>
+            <h2>Where I can<br><span>create value.</span></h2>
+            <p class="section-subtitle">
+                Persentase menunjukkan perkiraan tingkat kemampuan saat ini,
+                bukan sertifikasi atau hasil penilaian perusahaan.
+            </p>
+        </div>
+
+        <div class="expertise-grid" id="expertiseGrid"></div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+        <div class="section-heading reveal">
+            <p class="eyebrow">03 / TECHNICAL SKILLS</p>
+            <h2>Tools I use to<br><span>build and create.</span></h2>
+        </div>
+
+        <div class="skills-layout">
+            <div class="skills-intro reveal">
+                <h3>My technology stack</h3>
+                <p>
+                    Teknologi yang saya pelajari dan gunakan dalam proses
+                    membuat website, mengelola data, dan mengembangkan project.
+                </p>
+                <div class="skill-note">
+                    <span>✦</span>
+                    Persentase skill dapat diperbarui seiring pengalaman dan project.
+                </div>
+            </div>
+
+            <div class="skills-list reveal" id="skillsList"></div>
+        </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+        <div class="section-heading reveal">
+            <p class="eyebrow">04 / SELECTED PROJECTS</p>
+            <h2>Ideas turned into<br><span>real projects.</span></h2>
+            <p class="section-subtitle">
+                Project website, AI, dan desain yang saya kembangkan
+                sebagai bagian dari proses belajar.
+            </p>
+        </div>
+
+        <div class="project-toolbar reveal">
+            <div class="project-filters" id="projectFilters">
+                <button class="filter-button active" data-filter="all">All</button>
+                <button class="filter-button" data-filter="website">Website</button>
+                <button class="filter-button" data-filter="ai">AI</button>
+                <button class="filter-button" data-filter="design">Desain</button>
+            </div>
+            <span class="project-total" id="projectTotal">0 projects</span>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+        <div class="section-heading reveal">
+            <p class="eyebrow">05 / MY JOURNEY</p>
+            <h2>Progress over<br><span>perfection.</span></h2>
+        </div>
+
+        <div class="journey-list reveal">
+            <div class="journey-item">
+                <span class="journey-number">01</span>
+                <div>
+                    <h3>Building the foundation</h3>
+                    <p>Belajar dasar pemrograman, HTML, CSS, dan logika programming.</p>
+                </div>
+            </div>
+
+            <div class="journey-item">
+                <span class="journey-number">02</span>
+                <div>
+                    <h3>Creating web projects</h3>
+                    <p>Menerapkan pembelajaran ke dalam project website dan aplikasi.</p>
+                </div>
+            </div>
+
+            <div class="journey-item">
+                <span class="journey-number">03</span>
+                <div>
+                    <h3>Exploring data and AI</h3>
+                    <p>Memahami pengolahan data dan penggunaan AI untuk membantu pekerjaan.</p>
+                </div>
+            </div>
+
+            <div class="journey-item">
+                <span class="journey-number">04</span>
+                <div>
+                    <h3>Ready to learn in a team</h3>
+                    <p>Mencari pengalaman magang dan belajar melalui kolaborasi profesional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <div class="contact-card reveal">
+            <p class="eyebrow">06 / CONTACT</p>
+            <h2>Let's build something<br><span>meaningful.</span></h2>
+            <p>
+                Saya terbuka untuk kesempatan magang, kolaborasi project,
+                dan kesempatan belajar di bidang teknologi.
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com" class="button button-primary">
+                    Email Me ↗
+                </a>
+                <a href="https://github.com/riztang77-rgb" target="_blank" rel="noopener" class="button button-secondary">
+                    GitHub ↗
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="#home" class="brand">R<span>.</span>B</a>
+    <p>Designed & built by Rizky Bintang Alfahri</p>
+    <span>© <span id="currentYear"></span></span>
+</footer>
+
+<div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Tutup detail project">×</button>
+        <div class="modal-category" id="modalCategory"></div>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+
+        <div class="modal-section">
+            <h3>Project purpose</h3>
+            <p id="modalPurpose"></p>
+        </div>
+
+        <div class="modal-section">
+            <h3>My contribution</h3>
+            <p id="modalContribution"></p>
+        </div>
+
+        <div class="modal-section">
+            <h3>Technology</h3>
+            <div class="modal-tech" id="modalTech"></div>
+        </div>
+
+        <div class="modal-actions" id="modalActions"></div>
+    </div>
+</div>
+
+<script src="portofolio.js"></script>
+</body>
+</html>

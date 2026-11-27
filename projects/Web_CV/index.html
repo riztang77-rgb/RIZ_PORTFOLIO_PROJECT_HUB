@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raka Pratama — CV & Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="bg-glow"><span></span><span></span></div>
+<div class="cursor-light" id="cursorLight"></div>
+
+<nav>
+  <a href="#home" class="logo">RP<span>.</span>dev</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#experience">Pengalaman</a></li>
+    <li><a href="#skills">Keahlian</a></li>
+    <li><a href="#portfolio">Portofolio</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Selamat datang</p>
+      <h1>Hai, saya <span class="grad-name">Raka Pratama</span></h1>
+      <div class="hero-role"><span id="typedRole"></span></div>
+      <p class="tagline">Membangun produk digital yang cepat, rapi, dan enak dipakai — dari ide, desain, sampai kode yang jalan di production.</p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">Lihat Portofolio</a>
+        <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+      </div>
+      <div class="hero-socials" id="heroSocials">
+        <a href="#" style="animation-delay:.9s" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" style="animation-delay:1.05s" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" style="animation-delay:1.2s" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" style="animation-delay:1.35s" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="ring2"></div>
+      <div class="ring"></div>
+      <div class="photo-glow"></div>
+      <div class="hero-photo">RP</div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>SCROLL</span><span class="line"></span></div>
+</section>
+
+<!-- ABOUT / EDUCATION -->
+<section id="about">
+  <div class="section-head reveal">
+    <p class="eyebrow">Tentang</p>
+    <h2>Latar belakang & pendidikan</h2>
+    <p>Perjalanan akademik dan minat yang membentuk cara saya bekerja hari ini.</p>
+  </div>
+  <div class="timeline" id="timeline">
+    <div class="t-item reveal">
+      <span class="t-year">2022 — Sekarang</span>
+      <h3>S1 Teknik Informatika</h3>
+      <p class="t-org">Universitas Sebelas Maret</p>
+      <p class="desc">Fokus pada pengembangan web, struktur data, dan human-computer interaction. Aktif di organisasi kampus bidang teknologi.</p>
+    </div>
+    <div class="t-item reveal">
+      <span class="t-year">2021</span>
+      <h3>Bootcamp Full-Stack Web Development</h3>
+      <p class="t-org">Dicoding Academy</p>
+      <p class="desc">Menyelesaikan jalur pembelajaran back-end & front-end, termasuk proyek akhir aplikasi manajemen tugas.</p>
+    </div>
+    <div class="t-item reveal">
+      <span class="t-year">2019 — 2022</span>
+      <h3>SMA — Jurusan MIPA</h3>
+      <p class="t-org">SMA Negeri 1 Surakarta</p>
+      <p class="desc">Mulai belajar pemrograman dasar lewat ekstrakurikuler komputer, titik awal ketertarikan pada dunia software.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-head reveal">
+    <p class="eyebrow">Pengalaman</p>
+    <h2>Perjalanan profesional</h2>
+    <p>Beberapa peran dan proyek yang pernah saya jalani.</p>
+  </div>
+  <div class="exp-grid">
+    <div class="tilt-card exp-card reveal">
+      <div class="exp-top">
+        <div>
+          <h3>Front-End Developer</h3>
+          <p class="exp-org">PT Digital Nusantara</p>
+        </div>
+        <span class="exp-year">2023 — Sekarang</span>
+      </div>
+      <p class="desc">Membangun dan memelihara dashboard internal dengan React, meningkatkan performa loading halaman hingga 40%.</p>
+    </div>
+    <div class="tilt-card exp-card reveal">
+      <div class="exp-top">
+        <div>
+          <h3>Freelance Web Developer</h3>
+          <p class="exp-org">Mandiri / Klien Pribadi</p>
+        </div>
+        <span class="exp-year">2022 — 2023</span>
+      </div>
+      <p class="desc">Mengerjakan 10+ proyek landing page dan company profile untuk UMKM dengan fokus performa dan SEO dasar.</p>
+    </div>
+    <div class="tilt-card exp-card reveal">
+      <div class="exp-top">
+        <div>
+          <h3>Asisten Praktikum Pemrograman Web</h3>
+          <p class="exp-org">Universitas Sebelas Maret</p>
+        </div>
+        <span class="exp-year">2022</span>
+      </div>
+      <p class="desc">Membimbing 30+ mahasiswa memahami dasar HTML, CSS, dan JavaScript melalui sesi praktikum mingguan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-head reveal">
+    <p class="eyebrow">Keahlian</p>
+    <h2>Tools & teknologi</h2>
+    <p>Kemampuan teknis yang saya gunakan sehari-hari.</p>
+  </div>
+  <div class="skills-grid" id="skillsGrid">
+    <div class="skill-row reveal" data-percent="90">
+      <div class="skill-top"><span>JavaScript</span><span class="skill-val">90%</span></div>
+      <div class="bar-track"><div class="bar-fill"></div></div>
+    </div>
+    <div class="skill-row reveal" data-percent="85">
+      <div class="skill-top"><span>React.js</span><span class="skill-val">85%</span></div>
+      <div class="bar-track"><div class="bar-fill"></div></div>
+    </div>
+    <div class="skill-row reveal" data-percent="80">
+      <div class="skill-top"><span>UI/UX Design</span><span class="skill-val">80%</span></div>
+      <div class="bar-track"><div class="bar-fill"></div></div>
+    </div>
+    <div class="skill-row reveal" data-percent="75">
+      <div class="skill-top"><span>Node.js</span><span class="skill-val">75%</span></div>
+      <div class="bar-track"><div class="bar-fill"></div></div>
+    </div>
+    <div class="skill-row reveal" data-percent="70">
+      <div class="skill-top"><span>Git & GitHub</span><span class="skill-val">70%</span></div>
+      <div class="bar-track"><div class="bar-fill"></div></div>
+    </div>
+    <div class="skill-row reveal" data-percent="65">
+      <div class="skill-top"><span>Figma</span><span class="skill-val">65%</span></div>
+      <div class="bar-track"><div class="bar-fill"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="section-head reveal">
+    <p class="eyebrow">Sertifikat</p>
+    <h2>Pencapaian & pelatihan</h2>
+    <p>Sertifikasi yang mendukung kompetensi saya.</p>
+  </div>
+  <div class="grid-3">
+    <div class="tilt-card cert-card reveal">
+      <i class="fa-solid fa-medal"></i>
+      <h3>Front-End Web Developer</h3>
+      <p class="cert-issuer">Dicoding Academy — 2023</p>
+    </div>
+    <div class="tilt-card cert-card reveal">
+      <i class="fa-solid fa-medal"></i>
+      <h3>JavaScript Algorithms</h3>
+      <p class="cert-issuer">freeCodeCamp — 2022</p>
+    </div>
+    <div class="tilt-card cert-card reveal">
+      <i class="fa-solid fa-medal"></i>
+      <h3>UI/UX Design Fundamentals</h3>
+      <p class="cert-issuer">Skilvul — 2022</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-head reveal">
+    <p class="eyebrow">Layanan</p>
+    <h2>Apa yang bisa saya bantu</h2>
+    <p>Layanan yang saya tawarkan untuk klien maupun tim.</p>
+  </div>
+  <div class="grid-3">
+    <div class="tilt-card serv-card reveal">
+      <i class="fa-solid fa-code"></i>
+      <h3>Web Development</h3>
+      <p>Membangun website responsif dan cepat dengan React, dari landing page hingga web app.</p>
+    </div>
+    <div class="tilt-card serv-card reveal">
+      <i class="fa-solid fa-pen-ruler"></i>
+      <h3>UI/UX Design</h3>
+      <p>Merancang antarmuka yang jelas dan nyaman digunakan, lengkap dengan prototipe interaktif.</p>
+    </div>
+    <div class="tilt-card serv-card reveal">
+      <i class="fa-solid fa-gauge-high"></i>
+      <h3>Performance Audit</h3>
+      <p>Menganalisis dan mengoptimalkan kecepatan website agar pengalaman pengguna lebih baik.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="section-head reveal">
+    <p class="eyebrow">Portofolio</p>
+    <h2>Proyek terpilih</h2>
+    <p>Beberapa proyek yang pernah saya kerjakan.</p>
+  </div>
+  <div class="port-grid">
+    <div class="port-card reveal">
+      <div class="port-img"><i class="fa-solid fa-cart-shopping"></i></div>
+      <div class="port-overlay">
+        <h3>UMKM Store</h3>
+        <p>Platform e-commerce sederhana untuk UMKM lokal dengan sistem pembayaran terintegrasi.</p>
+        <div class="port-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+      </div>
+    </div>
+    <div class="port-card reveal">
+      <div class="port-img"><i class="fa-solid fa-chart-line"></i></div>
+      <div class="port-overlay">
+        <h3>Analytics Dashboard</h3>
+        <p>Dashboard visualisasi data penjualan real-time untuk tim internal perusahaan.</p>
+        <div class="port-tags"><span>React</span><span>Chart.js</span><span>REST API</span></div>
+      </div>
+    </div>
+    <div class="port-card reveal">
+      <div class="port-img"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="port-overlay">
+        <h3>EduTrack LMS</h3>
+        <p>Platform belajar online dengan fitur kuis, progress tracking, dan sertifikat otomatis.</p>
+        <div class="port-tags"><span>Next.js</span><span>Prisma</span><span>PostgreSQL</span></div>
+      </div>
+    </div>
+    <div class="port-card reveal">
+      <div class="port-img"><i class="fa-solid fa-utensils"></i></div>
+      <div class="port-overlay">
+        <h3>Resto Landing Page</h3>
+        <p>Landing page restoran dengan sistem reservasi meja dan menu digital interaktif.</p>
+        <div class="port-tags"><span>HTML/CSS</span><span>JS</span><span>Figma</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-head reveal">
+    <p class="eyebrow">Kontak</p>
+    <h2>Mari berkolaborasi</h2>
+    <p>Punya proyek atau ide? Kirim pesan, saya akan balas secepatnya.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal-left">
+      <div class="info-row"><i class="fa-solid fa-envelope"></i><span>raka.pratama@email.com</span></div>
+      <div class="info-row"><i class="fa-solid fa-phone"></i><span>+62 812-3456-7890</span></div>
+      <div class="info-row"><i class="fa-solid fa-location-dot"></i><span>Surakarta, Jawa Tengah, Indonesia</span></div>
+      <div class="hero-socials" style="margin-top:28px;">
+        <a href="#" style="opacity:1;animation:none;" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" style="opacity:1;animation:none;" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" style="opacity:1;animation:none;" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <form class="tilt-card contact-form reveal-right" onsubmit="event.preventDefault(); this.querySelector('.btn').textContent='Terkirim ✓';">
+      <div class="form-group">
+        <label>Nama</label>
+        <input type="text" placeholder="Nama lengkap" required>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="email@contoh.com" required>
+      </div>
+      <div class="form-group">
+        <label>Pesan</label>
+        <textarea placeholder="Tulis pesan Anda di sini..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Raka Pratama. Dibuat dengan HTML, CSS & JavaScript.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
