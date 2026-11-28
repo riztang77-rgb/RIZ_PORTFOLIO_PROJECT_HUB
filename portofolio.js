@@ -8,69 +8,85 @@ const bidang = [
   {
     nama: "Full-Stack Development",
     nilai: 70,
-
     deskripsi:
       "Mengembangkan website dari sisi tampilan hingga server dan database.",
 
     pekerjaan:
-      "Membuat halaman website, fitur login, pengelolaan data, API, dan menghubungkan frontend dengan backend.",
+      "Membuat halaman website, fitur login, dashboard, pengelolaan data, API, menghubungkan frontend dengan backend, serta mengelola database.",
 
     perusahaan:
-      "Full-Stack Developer, Web Developer",
+      "Full-Stack Developer, Web Developer, Junior Web Developer.",
 
-    tools:
-      "HTML, CSS, JavaScript, PHP, Laravel, MySQL"
+    teknologi: {
+      bahasa: ["HTML", "CSS", "JavaScript", "PHP", "SQL"],
+      framework: ["Laravel", "Bootstrap", "Tailwind CSS"],
+      database: ["MySQL"],
+      software: ["Visual Studio Code", "Laragon", "phpMyAdmin"],
+      tools: ["Git", "GitHub", "Postman", "Figma"]
+    }
   },
 
   {
     nama: "Data Analytics",
     nilai: 69,
-
     deskripsi:
       "Mengubah data menjadi informasi yang berguna untuk membantu pengambilan keputusan.",
 
     pekerjaan:
-      "Membersihkan data, mengolah data, mencari pola, membuat laporan, dan menyajikan visualisasi data.",
+      "Mengumpulkan data, membersihkan data, mengolah data, mencari pola, membuat laporan, dan menyajikan hasil analisis dalam bentuk visualisasi.",
 
     perusahaan:
-      "Data Analyst, Junior Data Analyst",
+      "Data Analyst, Junior Data Analyst, Business Intelligence Analyst.",
 
-    tools:
-      "SQL, Python, Spreadsheet, Visualisasi Data"
+    teknologi: {
+      bahasa: ["Python", "SQL"],
+      framework: ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
+      database: ["MySQL", "PostgreSQL"],
+      software: ["Microsoft Excel", "Power BI"],
+      tools: ["Jupyter Notebook", "Google Colab"]
+    }
   },
 
   {
     nama: "Software Engineering",
     nilai: 88,
-
     deskripsi:
       "Merancang, membangun, menguji, dan memperbaiki perangkat lunak.",
 
     pekerjaan:
-      "Membuat fitur aplikasi, memperbaiki bug, menulis kode terstruktur, menguji program, dan memelihara aplikasi.",
+      "Membuat fitur aplikasi, memperbaiki bug, menulis kode terstruktur, menguji program, mengelola database, dan memelihara aplikasi.",
 
     perusahaan:
-      "Software Engineer, Junior Software Developer",
+      "Software Engineer, Junior Software Developer, Application Developer.",
 
-    tools:
-      "PHP, JavaScript, Laravel, MySQL, Git"
+    teknologi: {
+      bahasa: ["PHP", "JavaScript", "Python", "Java", "C#"],
+      framework: ["Laravel", "Node.js", "Spring Boot", ".NET"],
+      database: ["MySQL", "PostgreSQL"],
+      software: ["Visual Studio Code", "Visual Studio"],
+      tools: ["Git", "GitHub", "Docker", "Postman"]
+    }
   },
 
   {
     nama: "Agentic AI",
     nilai: 50,
-
     deskripsi:
       "Mempelajari AI yang dapat menjalankan tugas bertahap dengan bantuan alat dan alur kerja.",
 
     pekerjaan:
-      "Menghubungkan AI dengan API, menyusun alur otomasi, menguji respons AI, dan membuat sistem pendukung pekerjaan.",
+      "Menghubungkan AI dengan API, menyusun alur otomasi, menguji respons AI, mengintegrasikan berbagai layanan, dan membuat sistem pendukung pekerjaan.",
 
     perusahaan:
-      "AI Engineer, AI Automation Developer",
+      "AI Engineer, AI Automation Developer, AI Application Developer.",
 
-    tools:
-      "Python, API AI, Prompt Engineering, Otomasi"
+    teknologi: {
+      bahasa: ["Python", "JavaScript"],
+      framework: ["LangChain", "LangGraph"],
+      database: ["Vector Database", "PostgreSQL"],
+      software: ["Visual Studio Code", "Google Colab"],
+      tools: ["OpenAI API", "Gemini API", "n8n", "GitHub", "Postman", "Ollama"]
+    }
   }
 ];
 
@@ -82,39 +98,28 @@ const bidang = [
 const keahlian = [
   {
     grup: "Frontend",
-
-    items: [
-      ["HTML", 85],
-      ["CSS", 80],
-      ["JavaScript", 70]
-    ]
+    deskripsi: "Teknologi untuk membangun tampilan website.",
+    items: ["HTML", "CSS", "JavaScript"]
   },
 
   {
     grup: "Backend & Database",
-
-    items: [
-      ["PHP", 75],
-      ["Laravel", 65],
-      ["MySQL", 70]
-    ]
+    deskripsi: "Teknologi untuk mengelola server dan penyimpanan data.",
+    items: ["PHP", "Laravel", "MySQL"]
   },
 
   {
     grup: "Tools & Desain",
-
-    items: [
-      ["Git & GitHub", 80],
-      ["Figma / UI UX", 65],
-      ["Python", 50]
-    ]
+    deskripsi: "Tools untuk pengembangan, kolaborasi, dan desain.",
+    items: ["Git & GitHub", "Figma / UI UX", "Python"]
   }
 ];
 
 
 /* ========================================
    DATA PROJECT
-   Ganti detail sesuai project asli.
+   Isi demo dengan URL website asli.
+   Isi repo dengan URL GitHub project.
 ======================================== */
 
 const projects = [
@@ -277,11 +282,13 @@ const projects = [
       "Menunjukkan materi yang telah dipelajari dan diselesaikan melalui platform pembelajaran.",
 
     belajar:
-      "Ganti dengan nama kelas dan keterampilan yang tercantum pada sertifikat aslimu.",
+      "Isi nama kelas dan keterampilan yang tercantum pada sertifikat aslimu.",
 
     teknologi: ["Pembelajaran", "Programming"],
 
-    gambar: "",
+    // Ganti dengan lokasi foto sertifikat milikmu.
+    gambar: "assets/sertifikat-dicoding.jpg",
+
     demo: "",
     repo: ""
   }
@@ -304,8 +311,14 @@ const $$ = (selector) => document.querySelectorAll(selector);
 function renderSkills() {
   const focusGrid = $("#focusGrid");
 
-  focusGrid.innerHTML = bidang.map((item) => `
-    <article class="focus-card reveal">
+  focusGrid.innerHTML = bidang.map((item, index) => `
+    <article
+      class="focus-card reveal"
+      data-skill="${index}"
+      tabindex="0"
+      role="button"
+      aria-label="Lihat detail ${item.nama}"
+    >
 
       <div class="focus-card-top">
         <h3>${item.nama}</h3>
@@ -314,22 +327,16 @@ function renderSkills() {
 
       <p>${item.deskripsi}</p>
 
-      <div class="focus-detail">
-        <strong>Yang dikerjakan</strong>
-        <p>${item.pekerjaan}</p>
-      </div>
-
-      <div class="focus-detail">
-        <strong>Bidang pekerjaan di perusahaan</strong>
-        <p>${item.perusahaan}</p>
-      </div>
-
-      <p class="focus-tools">
-        <strong>Teknologi:</strong> ${item.tools}
-      </p>
-
       <div class="focus-track">
-        <div class="focus-fill" data-value="${item.nilai}"></div>
+        <div
+          class="focus-fill"
+          data-value="${item.nilai}"
+        ></div>
+      </div>
+
+      <div class="focus-open">
+        <span>Lihat detail bidang</span>
+        <span>↗</span>
       </div>
 
     </article>
@@ -342,23 +349,94 @@ function renderSkills() {
 
       <h3>${group.grup}</h3>
 
-      ${group.items.map(([nama, nilai]) => `
-        <div class="skill-item">
+      <p>${group.deskripsi}</p>
 
-          <div class="skill-line">
-            <strong>${nama}</strong>
-            <span>${nilai}%</span>
-          </div>
-
-          <div class="skill-track">
-            <div class="skill-fill" data-value="${nilai}"></div>
-          </div>
-
-        </div>
-      `).join("")}
+      <div class="tags">
+        ${group.items.map(item => `
+          <span>${item}</span>
+        `).join("")}
+      </div>
 
     </article>
   `).join("");
+}
+
+
+/* ========================================
+   MODAL DETAIL KEAHLIAN
+======================================== */
+
+function openSkill(index) {
+  const item = bidang[index];
+
+  if (!item) return;
+
+  $("#skillModalCategory").textContent =
+    "DETAIL BIDANG KEAHLIAN";
+
+  $("#skillModalTitle").textContent = item.nama;
+  $("#skillModalPercent").textContent = `${item.nilai}%`;
+  $("#skillModalDescription").textContent = item.deskripsi;
+  $("#skillModalWork").textContent = item.pekerjaan;
+  $("#skillModalCareer").textContent = item.perusahaan;
+
+  const technologyContainer = $("#skillModalTechnology");
+
+  const labels = {
+    bahasa: "Bahasa Pemrograman",
+    framework: "Framework & Library",
+    database: "Database",
+    software: "Software",
+    tools: "Tools & Layanan"
+  };
+
+  technologyContainer.innerHTML = Object.entries(item.teknologi)
+    .map(([key, values]) => `
+      <div class="technology-box">
+        <h4>${labels[key]}</h4>
+        <p>${values.join(" · ")}</p>
+      </div>
+    `)
+    .join("");
+
+  $("#skillModal").classList.add("open");
+  $("#skillModal").setAttribute("aria-hidden", "false");
+
+  document.body.classList.add("modal-open");
+}
+
+function closeSkill() {
+  $("#skillModal").classList.remove("open");
+  $("#skillModal").setAttribute("aria-hidden", "true");
+
+  document.body.classList.remove("modal-open");
+}
+
+function setupSkillCards() {
+  $("#focusGrid").addEventListener("click", (event) => {
+    const card = event.target.closest("[data-skill]");
+
+    if (!card) return;
+
+    openSkill(Number(card.dataset.skill));
+  });
+
+  $("#focusGrid").addEventListener("keydown", (event) => {
+    const card = event.target.closest("[data-skill]");
+
+    if (!card) return;
+
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openSkill(Number(card.dataset.skill));
+    }
+  });
+
+  $("#skillModalClose").addEventListener("click", closeSkill);
+
+  $$("[data-close-skill]").forEach(element => {
+    element.addEventListener("click", closeSkill);
+  });
 }
 
 
@@ -414,49 +492,92 @@ function renderProjects(type = "website") {
     return;
   }
 
-  projectList.innerHTML = filteredProjects.map((project) => `
-    <article class="project reveal">
-
-      <div
-        class="project-art"
-        style="--art-color: ${project.warna}"
-      >
-        <small>${project.id} / ${project.kategori}</small>
-
+  projectList.innerHTML = filteredProjects.map((project) => {
+    const projectImage = project.gambar
+      ? `
         ${
-          project.gambar
-            ? `<img src="${project.gambar}" alt="${project.nama}">`
-            : `<span class="project-mark">${project.inisial}</span>`
+          project.type === "certificate"
+            ? `
+              <button
+                class="certificate-image-button"
+                type="button"
+                data-certificate-image="${project.id}"
+                aria-label="Perbesar ${project.nama}"
+              >
+                <img src="${project.gambar}" alt="${project.nama}">
+                <span class="certificate-zoom">⌕</span>
+              </button>
+            `
+            : `
+              <img src="${project.gambar}" alt="${project.nama}">
+            `
         }
-      </div>
+      `
+      : `<span class="project-mark">${project.inisial}</span>`;
 
-      <div class="project-content">
+    const directLink = project.demo
+      ? `
+        <a
+          href="${project.demo}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Buka website ↗
+        </a>
+      `
+      : `
+        <span class="project-link-disabled">
+          Link belum ditambahkan
+        </span>
+      `;
 
-        <span class="project-meta">${project.kategori}</span>
+    return `
+      <article class="project reveal">
 
-        <h3>${project.nama}</h3>
+        <div
+          class="project-art"
+          style="
+            --art-color: ${project.warna};
+            --art-glow: ${project.warna};
+          "
+        >
+          <small>${project.id} / ${project.kategori}</small>
 
-        <p>${project.ringkas}</p>
-
-        <p class="project-purpose">${project.fungsi}</p>
-
-        <div class="tags">
-          ${project.teknologi.map(tech => `
-            <span>${tech}</span>
-          `).join("")}
+          ${projectImage}
         </div>
 
-        <button
-          type="button"
-          data-project="${project.id}"
-        >
-          Lihat detail ↗
-        </button>
+        <div class="project-content">
 
-      </div>
+          <span class="project-meta">${project.kategori}</span>
 
-    </article>
-  `).join("");
+          <h3>${project.nama}</h3>
+
+          <p>${project.ringkas}</p>
+
+          <p class="project-purpose">${project.fungsi}</p>
+
+          <div class="tags">
+            ${project.teknologi.map(tech => `
+              <span>${tech}</span>
+            `).join("")}
+          </div>
+
+          <div class="project-actions">
+            <button
+              type="button"
+              data-project="${project.id}"
+            >
+              Lihat detail ↗
+            </button>
+
+            ${directLink}
+          </div>
+
+        </div>
+
+      </article>
+    `;
+  }).join("");
 
   observeReveals();
 }
@@ -471,9 +592,7 @@ function openProject(projectId) {
     item => item.id === projectId
   );
 
-  if (!project) {
-    return;
-  }
+  if (!project) return;
 
   $("#modalCategory").textContent = project.kategori;
   $("#modalTitle").textContent = project.nama;
@@ -528,6 +647,50 @@ function setupProjectTabs() {
 
 
 /* ========================================
+   LIGHTBOX SERTIFIKAT
+======================================== */
+
+function openCertificate(projectId) {
+  const project = projects.find(
+    item => item.id === projectId
+  );
+
+  if (!project || !project.gambar) return;
+
+  $("#lightboxImage").src = project.gambar;
+  $("#lightboxCaption").textContent = project.nama;
+
+  $("#certificateLightbox").classList.add("open");
+  $("#certificateLightbox").setAttribute("aria-hidden", "false");
+
+  document.body.classList.add("modal-open");
+}
+
+function closeCertificate() {
+  $("#certificateLightbox").classList.remove("open");
+  $("#certificateLightbox").setAttribute("aria-hidden", "true");
+
+  document.body.classList.remove("modal-open");
+}
+
+function setupCertificateLightbox() {
+  $("#projectList").addEventListener("click", (event) => {
+    const button = event.target.closest("[data-certificate-image]");
+
+    if (!button) return;
+
+    openCertificate(button.dataset.certificateImage);
+  });
+
+  $("#lightboxClose").addEventListener("click", closeCertificate);
+
+  $$("[data-close-lightbox]").forEach(element => {
+    element.addEventListener("click", closeCertificate);
+  });
+}
+
+
+/* ========================================
    NAVIGASI PONSEL
 ======================================== */
 
@@ -536,12 +699,15 @@ function setupMobileMenu() {
   const navLinks = $("#navLinks");
 
   menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
   navLinks.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
     });
   });
 }
@@ -608,6 +774,7 @@ function animateSkillBars() {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           const bar = entry.target;
+
           bar.style.width = `${bar.dataset.value}%`;
 
           barObserver.unobserve(bar);
@@ -671,9 +838,7 @@ function setupModal() {
   $("#projectList").addEventListener("click", (event) => {
     const button = event.target.closest("[data-project]");
 
-    if (!button) {
-      return;
-    }
+    if (!button) return;
 
     openProject(button.dataset.project);
   });
@@ -687,6 +852,8 @@ function setupModal() {
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
       closeProject();
+      closeSkill();
+      closeCertificate();
     }
   });
 }
@@ -711,9 +878,11 @@ function initPortfolio() {
 
   renderProjects("website");
 
+  setupSkillCards();
   setupProjectTabs();
   setupMobileMenu();
   setupModal();
+  setupCertificateLightbox();
 
   observeReveals();
   animateSkillBars();
