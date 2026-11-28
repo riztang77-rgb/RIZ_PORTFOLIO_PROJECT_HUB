@@ -1,129 +1,515 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio project hub — kumpulan project web dan sistem aplikasi.">
-  <title>RIZ PORTFOLIO — Project Hub</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rizky Bintang Alfahri — Portofolio</title>
+  <meta
+    name="description"
+    content="Portofolio Rizky Bintang Alfahri, pelajar dan pengembang web yang terus belajar tentang teknologi, data, desain, dan AI."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="porotfolio.css">
 </head>
+
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="RIZ Portfolio">
-      <span class="brand-mark">R</span>
-      <span>RIZ<span class="muted">/</span>LAB</span>
-    </a>
-    <nav>
-      <a href="#work">Projects</a>
-      <a href="#stack">Stack</a>
-      <a href="#structure">Structure</a>
-    </nav>
-    <a class="top-action" href="#contact">Contact</a>
+
+  <!-- Navigasi -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">RB<span>.</span>dev</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#journey">Perjalanan</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Karya</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">PROJECT HUB · 2026</p>
-        <h1>Membanun rizky,<br><span>bukan sekadar tampilan.</span></h1>
-        <p class="hero-text">
-          Kumpulan project yang dipisahkan berdasarkan fungsi: e-commerce, sistem informasi,
-          portfolio, event, kesehatan, travel, komunitas, dan lainnya.
-          Setiap project memiliki folder sendiri supaya mudah dikembangkan, dipresentasikan,
-          atau dipindahkan ke Laragon/hosting.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#work">Lihat Project</a>
-          <a class="btn ghost" href="#structure">Lihat Struktur</a>
+
+    <!-- Beranda -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+          <div class="availability">
+            <span class="status-dot"></span>
+            Terbuka untuk kesempatan magang
+          </div>
+
+          <p class="eyebrow">PELAJAR · DEVELOPER · PEMBELAJAR</p>
+
+          <h1>
+            Membangun sesuatu
+            yang <em>bermakna</em>
+            melalui teknologi.
+          </h1>
+
+          <p class="hero-description">
+            Saya Rizky Bintang Alfahri, pelajar yang tertarik pada
+            pengembangan web, software, data, desain, dan kecerdasan buatan.
+            Saya percaya setiap karya yang baik dimulai dari rasa ingin tahu
+            dan keberanian untuk mencoba.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="button button-primary">
+              Lihat karya <span>↗</span>
+            </a>
+
+            <a href="#about" class="button button-outline">
+              Kenali saya
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/riztang77-rgb" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+
+            <a href="https://wa.me/62NOMOR_KAMU" target="_blank" rel="noopener">
+              WhatsApp ↗
+            </a>
+
+            <a href="https://www.tiktok.com/@USERNAME_KAMU" target="_blank" rel="noopener">
+              TikTok ↗
+            </a>
+
+            <a href="https://www.instagram.com/USERNAME_KAMU" target="_blank" rel="noopener">
+              Instagram ↗
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal">
+          <div class="profile-card-top">
+            <span class="eyebrow">PROFIL SINGKAT</span>
+            <span class="location-pill">⌖ Indonesia</span>
+          </div>
+
+          <h2>Rizky Bintang Alfahri</h2>
+          <p class="profile-subtitle">Pelajar SMK · Calon Developer</p>
+
+          <div class="profile-stats">
+            <div>
+              <strong id="websiteCount">00</strong>
+              <span>Website</span>
+            </div>
+
+            <div>
+              <strong id="designCount">00</strong>
+              <span>Desain</span>
+            </div>
+
+            <div>
+              <strong id="certificateCount">00</strong>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+
+          <div class="profile-divider"></div>
+
+          <p class="small-label">HAL YANG SAYA PELAJARI</p>
+
+          <div class="tag-list">
+            <span>Pengembangan Web</span>
+            <span>Software</span>
+            <span>Data</span>
+            <span>AI</span>
+            <span>Desain</span>
+          </div>
+
+          <div class="profile-note">
+            <span class="note-icon">✳</span>
+            <p>
+              Bertumbuh melalui proses, satu project pada satu waktu.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+
+      <div class="hero-decoration decoration-one"></div>
+      <div class="hero-decoration decoration-two"></div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section class="section about-section" id="about">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 / TENTANG SAYA</p>
+            <h2>
+              Dari rasa ingin tahu
+              menuju <em>karya nyata.</em>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Saya adalah pelajar SMK yang tinggal dan belajar di lingkungan
+            pondok pesantren. Ketertarikan saya pada komputer perlahan
+            berkembang menjadi keinginan untuk memahami bagaimana teknologi
+            bekerja dan bagaimana teknologi bisa membantu orang lain.
+          </p>
+        </div>
+
+        <div class="about-grid">
+
+          <article class="about-card reveal">
+            <span class="about-number">01 — AWAL</span>
+            <div class="about-symbol">⌘</div>
+            <h3>Berawal dari rasa penasaran</h3>
+            <p>
+              Awalnya saya tertarik melihat website dan aplikasi yang
+              digunakan sehari-hari. Saya mulai mencari tahu bagaimana
+              tampilan, tombol, dan fitur di dalamnya dibuat.
+            </p>
+          </article>
+
+          <article class="about-card reveal">
+            <span class="about-number">02 — PROSES</span>
+            <div class="about-symbol">↗</div>
+            <h3>Belajar dengan mencoba</h3>
+            <p>
+              Saya mulai mempelajari HTML, CSS, JavaScript, dan teknologi
+              lainnya. Saya mencoba menerapkan materi melalui project
+              agar lebih memahami cara kerja sebuah aplikasi.
+            </p>
+          </article>
+
+          <article class="about-card reveal">
+            <span class="about-number">03 — SEKARANG</span>
+            <div class="about-symbol">✳</div>
+            <h3>Membangun kemampuan</h3>
+            <p>
+              Sekarang saya terus mengembangkan project website,
+              mempelajari backend dan database, serta mengeksplorasi
+              data, desain, dan kecerdasan buatan.
+            </p>
+          </article>
+
         </div>
       </div>
-      <div class="hero-panel">
-        <div class="terminal-head"><span></span><span></span><span></span><b>project-map</b></div>
-        <pre><code>portfolio/
-├── index.html
-├── assets/
-│   ├── css/
-│   └── js/
-└── projects/
-    ├── ecommerce/
-    ├── healthcare/
-    ├── haji-system/
-    ├── portfolio/
-    └── ...</code></pre>
-        <div class="panel-note">Gambar project bisa kamu ganti sendiri di bagian card.</div>
-      </div>
     </section>
 
-    <section class="stats">
-      <div><strong>17</strong><span>project group</span></div>
-      <div><strong>10+</strong><span>bidang</span></div>
-      <div><strong>HTML · CSS · JS</strong><span>frontend</span></div>
-      <div><strong>PHP · MySQL</strong><span>backend</span></div>
-    </section>
+    <!-- Perjalanan -->
+    <section class="section journey-section" id="journey">
+      <div class="container">
 
-    <section class="section" id="work">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">WORKSPACE</p>
-          <h2>Project yang sudah ada</h2>
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 / PERJALANAN</p>
+            <h2>
+              Perjalanan belajar
+              <em>yang terus berjalan.</em>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Tidak semua hal langsung bisa. Saya terus belajar,
+            mencoba, memperbaiki, dan membangun pengalaman
+            melalui proses yang saya jalani.
+          </p>
         </div>
-        <div class="filters" id="filters">
-          <button class="filter active" data-filter="all">Semua</button>
-          <button class="filter" data-filter="system">System</button>
-          <button class="filter" data-filter="commerce">Commerce</button>
-          <button class="filter" data-filter="website">Website</button>
-          <button class="filter" data-filter="portfolio">Portfolio</button>
+
+        <div class="journey-grid">
+
+          <div class="journey-panel reveal">
+            <div class="panel-heading">
+              <div class="panel-icon">⌘</div>
+              <div>
+                <h3>Pengalaman & aktivitas</h3>
+                <p>Proses belajar dan kegiatan</p>
+              </div>
+            </div>
+
+            <div class="timeline">
+
+              <article class="timeline-item">
+                <span class="timeline-date">AWAL PERJALANAN</span>
+                <h4>Mengenal dunia komputer</h4>
+                <p>
+                  Mulai tertarik dengan teknologi dan memahami
+                  dasar penggunaan komputer.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">MULAI BELAJAR</span>
+                <h4>Mempelajari pemrograman web</h4>
+                <p>
+                  Mengenal HTML, CSS, JavaScript, dan mencoba
+                  membuat halaman website sendiri.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">PROSES SEKARANG</span>
+                <h4>Membangun berbagai project</h4>
+                <p>
+                  Mengembangkan website, mengeksplorasi desain,
+                  dan mempelajari teknologi yang lebih luas.
+                </p>
+              </article>
+
+            </div>
+          </div>
+
+          <div class="journey-panel reveal">
+            <div class="panel-heading">
+              <div class="panel-icon green-icon">⌂</div>
+              <div>
+                <h3>Pendidikan</h3>
+                <p>Riwayat pendidikan</p>
+              </div>
+            </div>
+
+            <div class="timeline green-timeline">
+
+              <article class="timeline-item">
+                <span class="timeline-date">SEKARANG</span>
+                <h4>Sekolah Menengah Kejuruan</h4>
+                <p>
+                  Menempuh pendidikan dan mengembangkan kemampuan
+                  melalui pembelajaran serta kegiatan sekolah.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">PENDIDIKAN SEBELUMNYA</span>
+                <h4>Sekolah Menengah Pertama</h4>
+                <p>
+                  Membangun dasar pendidikan dan mulai mengenal
+                  minat terhadap teknologi.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">LINGKUNGAN BELAJAR</span>
+                <h4>Pondok Pesantren</h4>
+                <p>
+                  Menjalani pendidikan umum dan pesantren,
+                  sekaligus belajar mengatur waktu dan tanggung jawab.
+                </p>
+              </article>
+
+            </div>
+          </div>
+
         </div>
       </div>
-      <div class="project-grid" id="projectGrid"></div>
     </section>
 
-    <section class="section split" id="stack">
-      <div>
-        <p class="eyebrow">TECH STACK</p>
-        <h2>Teknologi yang dipakai di koleksi ini</h2>
-        <p class="muted-copy">Daftar ini menggambarkan teknologi yang terlihat dari project yang kamu kirim. Jangan dianggap semua skill sudah dikuasai; jadikan sebagai peta project.</p>
-      </div>
-      <div class="stack-grid">
-        <div class="stack-card"><b>Frontend</b><span>HTML · CSS · JavaScript</span></div>
-        <div class="stack-card"><b>Backend</b><span>PHP · REST-style API</span></div>
-        <div class="stack-card"><b>Database</b><span>MySQL · SQL</span></div>
-        <div class="stack-card"><b>Tools</b><span>Laragon · Git</span></div>
-        <div class="stack-card"><b>UI</b><span>Responsive layout · Components</span></div>
-        <div class="stack-card"><b>Libraries</b><span>Bootstrap · DataTables · Boxicons</span></div>
-      </div>
-    </section>
+    <!-- Keahlian -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
 
-    <section class="section structure" id="structure">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">FILE ORGANIZATION</p>
-          <h2>Kenapa dibuat bertingkat?</h2>
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 / KEAHLIAN</p>
+            <h2>
+              Peta kemampuan
+              <em>teknologi & desain.</em>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Bidang yang sedang saya pelajari, teknologi yang digunakan,
+            dan gambaran pekerjaan yang dapat dilakukan dalam perusahaan.
+          </p>
         </div>
-        <p class="muted-copy">Biar project banyak tidak bercampur. Portfolio utama hanya menjadi “pintu masuk”, sedangkan kode aplikasi tetap berada di folder masing-masing.</p>
-      </div>
-      <div class="structure-grid">
-        <article><span class="num">01</span><h3>Portfolio root</h3><p>Berisi landing portfolio, stylesheet global, JavaScript global, dan dokumentasi.</p></article>
-        <article><span class="num">02</span><h3>Projects</h3><p>Setiap aplikasi berdiri sendiri sehingga CSS, JS, PHP, database, dan gambar tidak saling bertabrakan.</p></article>
-        <article><span class="num">03</span><h3>Assets project</h3><p>Gambar, icon, dan file pendukung diletakkan di dalam project yang membutuhkannya.</p></article>
-        <article><span class="num">04</span><h3>Backend & database</h3><p>Project PHP/MySQL tetap punya konfigurasi dan SQL sendiri. Ini penting untuk Laragon.</p></article>
+
+        <div class="skill-summary reveal">
+          <div>
+            <span class="summary-label">FOKUS PENGEMBANGAN</span>
+            <strong>Belajar untuk membangun solusi.</strong>
+          </div>
+
+          <p>
+            Persentase merupakan penilaian mandiri atas pemahaman
+            dan pengalaman belajar, bukan hasil sertifikasi resmi.
+          </p>
+        </div>
+
+        <div class="focus-grid" id="focusGrid"></div>
+
+        <div class="language-section reveal">
+          <div class="language-heading">
+            <div>
+              <p class="eyebrow">BAHASA & TEKNOLOGI</p>
+              <h3>Teknologi yang saya gunakan</h3>
+            </div>
+            <span class="language-caption">Penilaian mandiri</span>
+          </div>
+
+          <div class="skill-groups" id="skillGroups"></div>
+        </div>
+
       </div>
     </section>
 
-    <section class="cta" id="contact">
-      <div>
-        <p class="eyebrow">NEXT STEP</p>
-        <h2>Ganti isi, gambar, dan identitasmu sendiri.</h2>
-        <p>File ini sengaja dibuat sebagai hub yang berbeda dari desain CV lama. Kamu tinggal mengganti nama, deskripsi, thumbnail, link sosial, dan menambahkan sertifikat saat sudah ada.</p>
+    <!-- Karya -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 / PORTOFOLIO</p>
+            <h2>
+              Karya yang saya
+              <em>bangun dan pelajari.</em>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Website, project AI, desain visual, dan sertifikat
+            pembelajaran yang menjadi bagian dari perjalanan saya.
+          </p>
+        </div>
+
+        <div class="project-overview reveal">
+          <div>
+            <span class="overview-label">TOTAL KARYA</span>
+            <strong id="projectCount">00</strong>
+          </div>
+
+          <div class="overview-divider"></div>
+
+          <p>
+            Setiap project adalah kesempatan untuk belajar
+            sesuatu yang baru dan meningkatkan kualitas karya berikutnya.
+          </p>
+        </div>
+
+        <div class="project-tabs reveal">
+          <button class="active" data-project-type="website">Website</button>
+          <button data-project-type="ai">AI</button>
+          <button data-project-type="design">Desain</button>
+          <button data-project-type="certificate">Sertifikat</button>
+        </div>
+
+        <div class="project-list" id="projectList"></div>
+
       </div>
-      <a class="btn primary" href="#home">Kembali ke atas ↑</a>
     </section>
+
+    <!-- Kontak -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="contact-card reveal">
+          <div class="contact-decoration">✳</div>
+
+          <p class="eyebrow">05 / KONTAK</p>
+
+          <h2>
+            Mari mulai sesuatu
+            <em>yang menarik.</em>
+          </h2>
+
+          <p class="contact-description">
+            Saya terbuka untuk kesempatan magang, belajar bersama,
+            dan pengalaman baru yang dapat membantu saya berkembang
+            sebagai developer.
+          </p>
+
+          <div class="contact-actions">
+            <a
+              href="https://wa.me/62NOMOR_KAMU"
+              class="button button-primary"
+              target="_blank"
+              rel="noopener"
+            >
+              Hubungi WhatsApp ↗
+            </a>
+
+            <a
+              href="https://github.com/riztang77-rgb"
+              class="button button-outline"
+              target="_blank"
+              rel="noopener"
+            >
+              Lihat GitHub ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <span>RIZ/LAB — Project Portfolio</span>
-    <span>Built with HTML · CSS · JavaScript</span>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">RB<span>.</span>dev</a>
+
+      <p>
+        Dibuat dengan rasa ingin tahu dan semangat untuk terus belajar.
+      </p>
+
+      <span>© <span id="currentYear"></span> Rizky Bintang Alfahri</span>
+    </div>
   </footer>
-  <script src="assets/js/app.js"></script>
+
+  <!-- Modal detail project -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+
+      <p class="eyebrow" id="modalCategory">DETAIL KARYA</p>
+      <h2 id="modalTitle">Nama project</h2>
+      <p class="modal-description" id="modalDescription"></p>
+
+      <div class="modal-detail">
+        <span>FUNGSI / KEGUNAAN</span>
+        <p id="modalPurpose"></p>
+      </div>
+
+      <div class="modal-detail">
+        <span>HAL YANG DIPELAJARI</span>
+        <p id="modalLearning"></p>
+      </div>
+
+      <div class="modal-detail">
+        <span>TEKNOLOGI</span>
+        <div class="tags" id="modalTags"></div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#" id="modalDemo" class="button button-primary" target="_blank" rel="noopener">
+          Lihat karya ↗
+        </a>
+
+        <a href="#" id="modalRepo" class="button button-outline" target="_blank" rel="noopener">
+          Lihat kode ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="portofolio.js"></script>
 </body>
 </html>
