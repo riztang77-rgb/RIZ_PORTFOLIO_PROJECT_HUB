@@ -1,10 +1,8 @@
-
 "use strict";
 
 /* ========================================
    DATA BIDANG KEMAMPUAN
 ======================================== */
-
 const bidang = [
   {
     nama: "Full-Stack Development",
@@ -63,10 +61,7 @@ const bidang = [
 
 /* ========================================
    DATA PROJECT
-   Semua folder project berada di:
-   project-website/NAMA_FOLDER/
 ======================================== */
-
 const projects = [
   {
     id: "01",
@@ -75,8 +70,8 @@ const projects = [
     kategori: "WEBSITE PORTOFOLIO",
     inisial: "CV",
     warna: "#24364d",
-    ringkas: "Website CV online untuk menampilkan profil, kemampuan, pengalaman, dan portofolio.",
-    fungsi: "Memperkenalkan identitas dan kemampuan secara profesional melalui website.",
+    ringkas: "Website pribadi untuk memperkenalkan diri, riwayat pendidikan, dan keahlian secara profesional.", 
+    fungsi: "Memudahkan orang lain (seperti HRD) melihat profil dan portofolio kamu hanya lewat satu link.", 
     belajar: "Mempelajari pembuatan halaman profil, struktur informasi, dan desain responsif.",
     teknologi: ["HTML", "CSS", "JavaScript"],
     gambar: "",
@@ -90,8 +85,8 @@ const projects = [
     kategori: "WEBSITE E-COMMERCE",
     inisial: "EC",
     warna: "#19394a",
-    ringkas: "Website toko online untuk menampilkan produk dan pengalaman berbelanja.",
-    fungsi: "Menyajikan katalog produk dan informasi toko dalam sebuah website.",
+    ringkas: "Toko online sederhana untuk memajang berbagai produk jualan layaknya toko di internet.",
+    fungsi: "Pengunjung bisa melihat daftar produk, harga, dan informasi toko dengan mudah.",
     belajar: "Mempelajari struktur toko online, kartu produk, dan navigasi website.",
     teknologi: ["Website", "E-Commerce"],
     gambar: "",
@@ -105,8 +100,8 @@ const projects = [
     kategori: "WEBSITE KAFE",
     inisial: "KS",
     warna: "#493323",
-    ringkas: "Website bertema kafe dan kopi dengan identitas visual yang hangat.",
-    fungsi: "Memperkenalkan kafe, menu, suasana, dan informasi kepada pengunjung.",
+    ringkas: "Website profil kafe yang menampilkan suasana, daftar menu, dan cerita di balik kedai kopi.",
+    fungsi: "Membantu calon pengunjung melihat menu dan lokasi sebelum datang ke kafe.",
     belajar: "Mempelajari desain website bisnis kuliner dan penyajian menu.",
     teknologi: ["Website", "UI/UX Design"],
     gambar: "",
@@ -481,7 +476,6 @@ const projects = [
 /* ========================================
    HELPER
 ======================================== */
-
 const $ = selector => document.querySelector(selector);
 const $$ = selector => document.querySelectorAll(selector);
 
@@ -489,7 +483,6 @@ const $$ = selector => document.querySelectorAll(selector);
 /* ========================================
    RENDER BIDANG KEMAMPUAN
 ======================================== */
-
 function renderSkills() {
   $("#focusGrid").innerHTML = bidang.map((item, index) => `
     <article
@@ -517,9 +510,18 @@ function renderSkills() {
     </article>
   `).join("");
 
+  // REVISI: Menambahkan persentase dan bar di bagian Teknologi
   $("#skillGroups").innerHTML = bidang.map((item, index) => `
     <article class="skill-group reveal">
-      <h3>${item.nama}</h3>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+        <h3 style="margin: 0;">${item.nama}</h3>
+        <span style="color: var(--blue); font-weight: bold; font-size: 14px;">${item.nilai}%</span>
+      </div>
+      
+      <div class="focus-track" style="margin-top: 10px; margin-bottom: 20px;">
+        <div class="focus-fill" data-value="${item.nilai}"></div>
+      </div>
+
       <p>${item.deskripsi}</p>
       <div class="tags">
         ${Object.values(item.teknologi).flat().map(tech => `
@@ -534,7 +536,6 @@ function renderSkills() {
 /* ========================================
    MODAL DETAIL KEAHLIAN
 ======================================== */
-
 function openSkill(index) {
   const item = bidang[index];
   if (!item) return;
@@ -600,7 +601,6 @@ function setupSkillCards() {
 /* ========================================
    JUMLAH KARYA
 ======================================== */
-
 function updateCounts() {
   const count = type => projects.filter(project => project.type === type).length;
 
@@ -612,15 +612,24 @@ function updateCounts() {
 
 
 /* ========================================
-   RENDER PROJECT
+   RENDER PROJECT (HANYA 2 DI BERANDA)
 ======================================== */
-
-function renderProjects(type = "all") {
+function renderProjects(type = "website") {
   const projectList = $("#projectList");
+  
+  // Cek apakah ini halaman beranda (index) atau halaman detail (semua-karya)
+  const isHomepage = !window.location.pathname.includes("semua-karya.html");
 
-  const filteredProjects = type === "all"
+  let filteredProjects = type === "all"
     ? projects
     : projects.filter(project => project.type === type);
+
+  const totalProjects = filteredProjects.length;
+
+  // Jika di beranda, potong array hanya menjadi 2 item
+  if (isHomepage) {
+    filteredProjects = filteredProjects.slice(0, 2);
+  }
 
   if (!filteredProjects.length) {
     projectList.innerHTML = `
@@ -686,9 +695,6 @@ function renderProjects(type = "all") {
           </div>
 
           <div class="project-actions">
-            <button type="button" data-project="${project.id}">
-              Lihat detail ↗
-            </button>
             ${directLink}
           </div>
         </div>
@@ -696,15 +702,25 @@ function renderProjects(type = "all") {
     `;
   }).join("");
 
+  // Jika berada di beranda dan total karya lebih dari 2, tambahkan tombol "Lihat Semua Karya"
+  if (isHomepage && totalProjects > 2) {
+    projectList.innerHTML += `
+      <div style="grid-column: 1 / -1; text-align: center; margin-top: 20px;">
+        <a href="semua-karya.html?tipe=${type}" class="button button-outline">
+          Lihat Semua Karya ${type.charAt(0).toUpperCase() + type.slice(1)} ↗
+        </a>
+      </div>
+    `;
+  }
+
   observeReveals();
   animateSkillBars();
 }
 
 
 /* ========================================
-   DETAIL PROJECT
+   DETAIL PROJECT (HANYA JIKA DI HALAMAN SEMUA-KARYA)
 ======================================== */
-
 function openProject(projectId) {
   const project = projects.find(item => item.id === projectId);
   if (!project) return;
@@ -743,7 +759,6 @@ function closeProject() {
 /* ========================================
    TAB KATEGORI PROJECT
 ======================================== */
-
 function setupProjectTabs() {
   const tabs = $$("[data-project-type]");
 
@@ -760,7 +775,6 @@ function setupProjectTabs() {
 /* ========================================
    LIGHTBOX SERTIFIKAT
 ======================================== */
-
 function openCertificate(projectId) {
   const project = projects.find(item => item.id === projectId);
   if (!project || !project.gambar) return;
@@ -797,7 +811,6 @@ function setupCertificateLightbox() {
 /* ========================================
    NAVIGASI PONSEL
 ======================================== */
-
 function setupMobileMenu() {
   const menuToggle = $("#menuToggle");
   const navLinks = $("#navLinks");
@@ -819,7 +832,6 @@ function setupMobileMenu() {
 /* ========================================
    ANIMASI SCROLL
 ======================================== */
-
 let revealObserver;
 
 function observeReveals() {
@@ -850,7 +862,6 @@ function observeReveals() {
 /* ========================================
    ANIMASI BAR KEMAMPUAN
 ======================================== */
-
 function animateSkillBars() {
   const bars = $$(".skill-fill, .focus-fill");
 
@@ -878,7 +889,6 @@ function animateSkillBars() {
 /* ========================================
    NAVIGASI AKTIF SAAT SCROLL
 ======================================== */
-
 function setupActiveNavigation() {
   const sections = $$("main section[id]");
   const navItems = $$(".nav-links a");
@@ -907,14 +917,18 @@ function setupActiveNavigation() {
 /* ========================================
    EVENT MODAL
 ======================================== */
-
 function setupModal() {
-  $("#projectList").addEventListener("click", event => {
-    const button = event.target.closest("[data-project]");
-    if (button) openProject(button.dataset.project);
-  });
+  // Hanya daftarkan klik jika elemen modal ada di halaman
+  const projectList = $("#projectList");
+  if (projectList) {
+    projectList.addEventListener("click", event => {
+      const button = event.target.closest("[data-project]");
+      if (button) openProject(button.dataset.project);
+    });
+  }
 
-  $("#modalClose").addEventListener("click", closeProject);
+  const modalClose = $("#modalClose");
+  if (modalClose) modalClose.addEventListener("click", closeProject);
 
   $$("[data-close-modal]").forEach(element => {
     element.addEventListener("click", closeProject);
@@ -933,20 +947,40 @@ function setupModal() {
 /* ========================================
    TAHUN FOOTER
 ======================================== */
-
 function setCurrentYear() {
-  $("#currentYear").textContent = new Date().getFullYear();
+  const yearEl = $("#currentYear");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 }
 
 
 /* ========================================
    JALANKAN SEMUA FITUR
 ======================================== */
-
 function initPortfolio() {
   renderSkills();
   updateCounts();
-  renderProjects("all");
+  
+  // Cek halaman saat ini
+  const isHomepage = !window.location.pathname.includes("semua-karya.html");
+
+  if (isHomepage) {
+    renderProjects("website"); // Beranda mulai dari tab website
+  } else {
+    // Jika di halaman semua-karya.html, baca parameter URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const tipeKarya = urlParams.get('tipe') || 'all';
+    
+    // Set tab yang aktif sesuai URL
+    const tabs = $$("[data-project-type]");
+    tabs.forEach(tab => {
+      tab.classList.remove("active");
+      if (tab.dataset.projectType === tipeKarya) {
+        tab.classList.add("active");
+      }
+    });
+
+    renderProjects(tipeKarya); // Render semua karya tanpa batasan 2
+  }
 
   setupSkillCards();
   setupProjectTabs();

@@ -15,7 +15,6 @@
 }
 
 /* RESET */
-
 * {
   margin: 0;
   padding: 0;
@@ -121,7 +120,6 @@ a:focus-visible {
 }
 
 /* NAVIGASI */
-
 .navbar {
   position: sticky;
   top: 0;
@@ -184,7 +182,6 @@ a:focus-visible {
 }
 
 /* TOMBOL */
-
 .button {
   min-height: 48px;
   display: inline-flex;
@@ -223,7 +220,6 @@ a:focus-visible {
 }
 
 /* BERANDA */
-
 .hero {
   min-height: 690px;
   display: flex;
@@ -310,7 +306,6 @@ a:focus-visible {
 }
 
 /* KARTU PROFIL */
-
 .profile-card {
   position: relative;
   padding: 28px;
@@ -446,7 +441,6 @@ a:focus-visible {
 }
 
 /* TENTANG */
-
 .about-section {
   border-top: 1px solid rgba(255,255,255,.04);
   background: #0b0f15;
@@ -505,7 +499,6 @@ a:focus-visible {
 }
 
 /* PERJALANAN */
-
 .journey-section {
   background: radial-gradient(ellipse at 100% 30%,rgba(0,214,160,.06),transparent 35%);
 }
@@ -623,7 +616,6 @@ a:focus-visible {
 }
 
 /* KEAHLIAN */
-
 .skills-section {
   background: #0b0f15;
 }
@@ -752,7 +744,6 @@ a:focus-visible {
 }
 
 /* BAHASA DAN TEKNOLOGI */
-
 .language-section {
   margin-top: 80px;
 }
@@ -806,7 +797,6 @@ a:focus-visible {
 }
 
 /* MODAL DETAIL KEAHLIAN */
-
 .skill-modal-content {
   width: min(700px,100%);
 }
@@ -848,7 +838,6 @@ a:focus-visible {
 }
 
 /* PORTOFOLIO */
-
 .projects-section {
   background: radial-gradient(ellipse at 0% 50%,rgba(0,200,248,.06),transparent 35%);
 }
@@ -1040,7 +1029,6 @@ a:focus-visible {
   margin-top: 22px;
 }
 
-.project-actions button,
 .project-actions a {
   padding: 0;
   border: 0;
@@ -1051,7 +1039,6 @@ a:focus-visible {
   font-weight: 600;
 }
 
-.project-actions button:hover,
 .project-actions a:hover {
   color: #7be5ff;
 }
@@ -1072,7 +1059,6 @@ a:focus-visible {
 }
 
 /* SERTIFIKAT */
-
 .certificate-image-button {
   position: relative;
   display: block;
@@ -1113,7 +1099,6 @@ a:focus-visible {
 }
 
 /* KONTAK */
-
 .contact-section {
   padding-top: 70px;
   padding-bottom: 110px;
@@ -1170,7 +1155,6 @@ a:focus-visible {
 }
 
 /* FOOTER */
-
 .footer {
   border-top: 1px solid var(--line);
   background: var(--bg);
@@ -1191,7 +1175,6 @@ a:focus-visible {
 }
 
 /* MODAL PROJECT */
-
 .modal {
   position: fixed;
   inset: 0;
@@ -1294,7 +1277,6 @@ a:focus-visible {
 }
 
 /* LIGHTBOX SERTIFIKAT */
-
 .image-lightbox {
   position: fixed;
   inset: 0;
@@ -1360,7 +1342,6 @@ a:focus-visible {
 }
 
 /* ANIMASI */
-
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -1378,7 +1359,6 @@ a:focus-visible {
 }
 
 /* TABLET */
-
 @media (max-width: 900px) {
   .section {
     padding: 85px 0;
@@ -1429,7 +1409,6 @@ a:focus-visible {
 }
 
 /* PONSEL */
-
 @media (max-width: 600px) {
   .container {
     width: min(var(--container),calc(100% - 32px));
@@ -1636,7 +1615,6 @@ a:focus-visible {
 }
 
 /* AKSESIBILITAS */
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
